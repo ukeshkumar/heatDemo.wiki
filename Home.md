@@ -1,13 +1,40 @@
 Welcome to the heatEasy wiki!
 
 Guessing Whats Mean by HeatEasy ? 
+Writing Heat template is herculean task for beginners right.Our simple python api application will  get minimal information like   
+    * instance name
+    * count
+    * image
+via api.
+
+   heateasy will create the yaml and post it to your openstack and keep tracks of the progress.
+
+Openstack supports api service then why to go  for heatEsay ? 
+
+* Eg , The openstack api version getiing changes time to time, in order to provide the unified single set of api will makes ur life easy:) 
+Sounds interesting ??? 
+
+Architecture 
 
 
+client api  -----> heateasy server ------> openstack 
+
+Features 
+* creates yaml dynamically 
+* single api's to suppport all openstack version 
+
+Miles to Go Ahead !!!! 
+Our future goals 
+
+* UI to create YAML file for deployment with few  clicks 
+* Providing multiple support like load balancing, auto scaling etc.., 
+sounds Good ?? and are a python dev ?? 
+Join us with our  developers :) 
 Developers 
 
 Ukesh kumar
+Tamil Vanan 
 Aditya 
-Tamil 
 Venkata mahesh 
 Shreya 
 
