@@ -13,11 +13,15 @@ Openstack supports api service then why to go  for heatEsay ?
 
 * Eg , The open stack api version getting changes time to time, in order to provide the unified single set of api will makes your  life easy:) 
 Sounds interesting ??? 
+
+
 ## How To install 
-step 1:  Download https://github.com/ukeshkumar/heatDemo/blob/master/dist/heatEaSY-100.tar.gz 
-step 2 : pip install heatEaSY-100.tar.gz
-step 3:  To run the application  hit heateasy command 
-step4 4: its Done :) 
+step 1: Download https://github.com/ukeshkumar/heatDemo/blob/master/dist/heatEaSY-100.tar.gz 
+step 2: pip install heatEaSY-100.tar.gz
+step 3: To run the application  hit heateasy command 
+step 4: its Done :) 
+
+
 ## Architecture 
 
 client api  -----> heateasy server ------> openstack 
