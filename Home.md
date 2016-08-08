@@ -3,7 +3,7 @@
 ## Guessing Whats Mean by HeatEasy ? 
 Writing Heat template is herculean task for beginners right.Our simple python api application will  get minimal information like   
 * instance name 
-*  instance_count
+* instance_count
 * image
 via api.
 
@@ -38,5 +38,6 @@ Ukesh kumar
 Tamil Vanan 
 Aditya 
 Venkata mahesh 
-Shreya 
+Himanshu 
+Shreya
 
