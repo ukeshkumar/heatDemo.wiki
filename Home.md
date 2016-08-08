@@ -18,7 +18,7 @@ Sounds interesting ???
 ## How To install 
 1. Download https://github.com/ukeshkumar/heatDemo/blob/master/dist/heatEaSY-100.tar.gz 
 2. pip install heatEaSY-100.tar.gz
-3. To run the application  hit heateasy command 
+3. To run the application  hit ### heateasy command 
 4. its Done :) 
 
 
