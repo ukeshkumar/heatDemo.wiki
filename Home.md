@@ -41,10 +41,10 @@ Join us with our  developers :)
 
 ## Developers 
 
-Ukesh kumar
-Tamil Vanan 
-Aditya 
-Venkata mahesh 
-Himanshu 
-Shreya
+Ukesh kumar,
+Tamil Vanan ,
+Aditya ,
+Venkata mahesh ,
+Himanshu ,
+Shreya.
 
