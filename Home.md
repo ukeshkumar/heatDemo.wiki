@@ -16,10 +16,10 @@ Sounds interesting ???
 
 
 ## How To install 
-step 1: Download https://github.com/ukeshkumar/heatDemo/blob/master/dist/heatEaSY-100.tar.gz 
-step 2: pip install heatEaSY-100.tar.gz
-step 3: To run the application  hit heateasy command 
-step 4: its Done :) 
+1. Download https://github.com/ukeshkumar/heatDemo/blob/master/dist/heatEaSY-100.tar.gz 
+2. pip install heatEaSY-100.tar.gz
+3. To run the application  hit heateasy command 
+4. its Done :) 
 
 
 ## Architecture 
